@@ -144,6 +144,35 @@ Based on the analysis, I recommend that management:
 
 ---
 
+Advanced Analysis & Multi-Page Dashboard
+Extended this project from a single-page Week 2 overview into a full advanced analytics build as part of the AnalystLab Africa Data Analytics Internship (Week 3).
+
+What's new:
+
+Advanced business analysis — monthly/quarterly time trends, year-over-year growth, product-level and customer-level profitability (down to individual SKUs and named customers)
+9 KPIs + 9 DAX measures, including Sales Growth %, Profit Growth %, Average Discount, and a Loss-Making Orders % measure using SUMMARIZE/VAR
+Seasonality confirmed: Q4 outperforms Q1 in every year of the dataset (2014–2017), with a month × year heatmap to visualize it
+4-page dashboard (Executive Summary, Time Analysis, Products, Customers & Regions) with page-navigation buttons and a reset-filters bookmark, replacing the single-page Week 2 layout
+5 key insights + 6 evidence-based recommendations, each traceable to a specific chart or measure on the dashboard
+
+Key finding this week: discounting above 20% is reliably loss-making (confirmed via correlation analysis, r = -0.48 within Furniture specifically) — the single most actionable insight in the project, since it points to a policy fix rather than a structural one.
+
+Files added:
+
+├── reports/
+
+│   ├── Week3_1_Project_Continuity_Summary.docx
+
+│   ├── Week3_2_Advanced_Business_Analysis.docx
+
+│   ├── Week3_3-4_KPIs_And_DAX_Measures.docx
+
+│   ├── Week3_5-6_TimeAnalysis_And_BusinessProblems.docx
+
+│   └── Week3_8_Business_Insights_And_Recommendations.docx
+
+└── dashboard/
+
 ## 👩🏽‍💻 About Me
 
 **Gladys Ogbeifun**
@@ -152,7 +181,7 @@ Data Analyst | AI Automation | Business Operations
 
 This project demonstrates my ability to transform raw business data into meaningful insights and communicate those insights in a way that supports business decision-making.
 [Superstores_Sales & Profitablity_Project.pdf](https://github.com/user-attachments/files/31094047/Superstores_Sales.Profitablity_Project.pdf)
-
+https://drive.google.com/file/d/1TSHvGcflSBa0n7gleSlMxXYnfWSi5Uau/view?usp=drive_link
 
 ---
 
